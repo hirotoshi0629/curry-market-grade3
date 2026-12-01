@@ -102,3 +102,45 @@ main{width:min(1120px,calc(100% - 32px));margin:30px auto 72px}.panel{background
 .quiz-choices .choice{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:132px}
 .quiz-choices .choice img{display:block;width:100%;height:82px;max-width:100%;max-height:82px;object-fit:contain;object-position:center}
 @media(max-width:800px){.quiz-choices .choice{min-height:145px}.quiz-choices .choice img{height:95px;max-height:95px}}
+
+/* Tablet layout for the order listening game: fit controls and all six choices on one screen. */
+@media(max-width:1100px){
+ main:has(#order-listen:not([hidden])){margin-top:8px;margin-bottom:8px}
+ .order-listen-section{margin-top:0;padding:10px 14px 12px}
+ .order-listen-section .section-heading{margin-bottom:8px}
+ .order-listen-section .section-heading h2{margin:3px 0;font-size:22px}
+ .order-listen-section .section-heading p{font-size:12px;line-height:1.4}
+ .order-game-card{padding:12px}
+ .order-prompt{margin:8px auto;padding:10px}
+ .order-prompt span:first-child{font-size:clamp(22px,3vw,29px)}
+ .order-prompt span:last-child{font-size:12px}
+ .order-audio-actions .button{padding:8px 13px;font-size:13px}
+ .order-hint{margin:6px 0;font-size:12px}
+ .order-choices.quiz-choices{gap:8px}
+ .order-choices.quiz-choices .choice{height:210px;min-height:210px;padding:7px}
+ .order-choices.quiz-choices .choice img{display:block;width:100%;height:175px;max-width:100%;max-height:175px;object-fit:contain;object-position:center}
+ .order-choices.quiz-choices .choice-name{font-size:15px}
+ .order-game-card .feedback{min-height:22px;margin:7px 0 0}
+ .order-game-card .next-button{margin-top:5px;padding:9px 14px}
+}
+@media(max-width:1100px) and (max-height:850px){
+ body:has(#order-listen:not([hidden])) .topbar{height:56px}
+ main:has(#order-listen:not([hidden])){margin-top:4px;margin-bottom:4px}
+ .order-listen-section{padding:5px 10px 6px}
+ .order-listen-section .section-heading{margin-bottom:4px}
+ .order-listen-section .section-heading h2{font-size:20px}
+ .order-listen-section .section-heading p{font-size:11px;line-height:1.25}
+ .order-game-card{padding:8px}
+ .order-game-card .quiz-top{font-size:11px}
+ .order-prompt{margin:4px auto;padding:6px 10px}
+ .order-prompt span:first-child{font-size:clamp(20px,3vw,25px)}
+ .order-prompt span:last-child{font-size:11px}
+ .order-audio-actions .button{padding:6px 10px;font-size:12px}
+ .order-hint{margin:4px 0;font-size:11px;line-height:1.2}
+ .order-choices.quiz-choices{gap:6px}
+ .order-choices.quiz-choices .choice{height:clamp(132px,calc((100dvh - 430px)/2),158px);min-height:clamp(132px,calc((100dvh - 430px)/2),158px);padding:6px}
+ .order-choices.quiz-choices .choice img{height:clamp(100px,calc((100dvh - 490px)/2),126px);max-height:clamp(100px,calc((100dvh - 490px)/2),126px)}
+ .order-choices.quiz-choices .choice-name{font-size:14px}
+ .order-game-card .feedback{min-height:18px;margin:4px 0 0}
+ .order-game-card .next-button{margin-top:2px;padding:8px 12px}
+}
